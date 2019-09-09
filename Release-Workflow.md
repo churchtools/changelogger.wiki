@@ -2,6 +2,7 @@
 
 ## Build PHAR
 
+- Bump version number in `config/app.php`
 - Execute `changelogger app:build` and commit PHAR file
 - Execute `changelogger release v<version>` and commit `CHANGELOG.md`
 - Bump Version and create git tag
