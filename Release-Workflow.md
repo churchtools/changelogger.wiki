@@ -1,4 +1,7 @@
+## Update Website
 
+- Copy updated `CHANGELOG.md` to `docs/changelog.md` (keep frontmatter)
+- Build & deploy new site: `./deploy.sh`
 
 ## Build PHAR
 
