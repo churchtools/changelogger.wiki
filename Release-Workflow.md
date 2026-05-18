@@ -10,8 +10,3 @@
 - Sign PHAR with `gpg -ab builds/changelogger-<version>.phar`
 - Upload PHAR and ASC to [GitHub release](https://github.com/churchtools/changelogger/releases)
 
-## Update Website
-
-- Copy updated `CHANGELOG.md` to `docs/changelog.md` (keep frontmatter)
-- Build & deploy new site: `./deploy.sh`
-- Bump Version and create git tag
